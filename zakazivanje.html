@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Bojana Turkalj">
+  <title>Zakazivanje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="zaglavlje">
+    <a href="index.html"><img class="logo" src="logo.png" alt="Azure Nail Studio"></a>
+    <nav><ul><li><a href="index.html">Početna</a></li><li><a href="usluge.html">Usluge</a></li><li><a href="zakazivanje.html" aria-current="page">Zakazivanje</a></li></ul></nav>
+  </header>
+  <main>
+    <h1>Zakazivanje</h1>
+    <form id="forma">
+      <fieldset>
+        <legend>Usluga</legend>
+        <div class="izbor">
+          <label><input type="radio" name="usluga" value="Manikir" required checked> Manikir</label>
+          <label><input type="radio" name="usluga" value="Pedikir" required> Pedikir</label>
+        </div>
+      </fieldset>
+      <fieldset data-za="Manikir">
+        <legend>Dužina noktiju</legend>
+        <div class="izbor">
+          <label><input type="radio" name="duzina" value="Kratki" required> Kratki</label>
+          <label><input type="radio" name="duzina" value="Srednji" required> Srednji</label>
+          <label><input type="radio" name="duzina" value="Dugi" required> Dugi</label>
+        </div>
+      </fieldset>
+      <fieldset data-za="Manikir">
+        <legend>Vrsta manikira</legend>
+        <div class="izbor">
+          <label><input type="radio" name="manikir" value="Cover gel" required> Cover gel</label>
+          <label><input type="radio" name="manikir" value="Cela boja" required> Cela boja</label>
+          <label><input type="radio" name="manikir" value="Frenč" required> Frenč</label>
+          <label><input type="radio" name="manikir" value="Crtanje" required> Crtanje</label>
+        </div>
+      </fieldset>
+      <fieldset data-za="Pedikir">
+        <legend>Vrsta pedikira</legend>
+        <div class="izbor">
+          <label><input type="radio" name="pedikir" value="Sa gel lakom" required> Sa gel lakom</label>
+          <label><input type="radio" name="pedikir" value="Bez gel laka" required> Bez gel laka</label>
+          <label><input type="radio" name="pedikir" value="Frenč" required> Frenč</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Termin i podaci</legend>
+        <div class="polja">
+          <label>Ime i prezime <input type="text" name="ime" autocomplete="name" required></label>
+          <label>Telefon <input type="tel" name="telefon" autocomplete="tel" pattern="[0-9+ \/\-]{6,20}" title="Unesi broj telefona" required></label>
+          <label>Datum <input type="date" name="datum" required></label>
+          <label>Vreme <input type="time" name="vreme" min="09:00" max="19:00" step="1800" required></label>
+          <label class="siroko">Napomena <textarea name="napomena" rows="3"></textarea></label>
+        </div>
+      </fieldset>
+      <button class="dugme" type="submit">Zakaži termin</button>
+    </form>
+    <div id="potvrda" role="status" tabindex="-1" hidden></div>
+    <script src="script.js"></script>
+  </main>
+  <footer>
+    <p>© 2026 Bojana Turkalj</p>
+    <p>Studentski projekat iz predmeta Veb komunikacije</p>
+  </footer>
+</body>
+</html>
